@@ -24,6 +24,8 @@ echo "update votes to solr"
 python manage.py upload_votes_to_solr
 echo "merge legislation considerations"
 python manage.py merge_legislation_considerations --mandate 4 --priority-organizations 1 137 590 293
+echo "summarize legislation"
+python manage.py summarize_legislation    
 echo "send notifications"
 python manage.py send_daily_notifications
 echo "run tests"
