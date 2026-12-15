@@ -371,6 +371,10 @@ class LegislationParser(object):
             else:
                 date_iso = None
 
+            # Adjust procedure phase for legislative referendum
+            if legislation_procedure_phase == "Zakonodajni referendum":
+                legislation_procedure_phase = "Sklep o zakonodajnem referendumu"
+
             legislation_documents = wraped_legislation.get("PODDOKUMENTI", [])
             document_unids = get_values(legislation_documents)
 
