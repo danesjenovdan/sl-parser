@@ -6,4 +6,4 @@ resources:
 images:
   - name: parlaparser-slovenija
     newName: rg.fr-par.scw.cloud/djnd/parlaparser-slovenija
-    newTag: '9dbb8e0e21a7209d79e48c2fc0db85df150a70a3'
+    newTag: '9643baeebec5e1c6f531cbe847404b585b508a90'
